@@ -1,0 +1,11 @@
+[package]
+name = "ker/substance"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+description = "A typed, physics-inspired networking library for Roblox. Schema-first, Reaction-driven, and validated in dev."
+license = "MIT"
+authors = ["mkl48"]
+include = ["default.project.json", "wally.toml", "src"]
+
+[dependencies]
